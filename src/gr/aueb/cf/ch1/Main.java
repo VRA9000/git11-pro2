@@ -20,4 +20,7 @@ public class Main {
     public static int div(int a, int b){
         return a / b;
     }
+    public static void hello(){
+        System.out.println("Hello World");
+    }
 }
