@@ -10,17 +10,24 @@ public class Main {
 
     }
 
-    public static int add(int a, int b){
+    public static int add(int a, int b) {
         return a + b;
     }
 
-    public static int sub(int a, int b){
+    public static int sub(int a, int b) {
         return a - b;
     }
-    public static int div(int a, int b){
+
+    public static int div(int a, int b) {
         return a / b;
     }
-    public static void hello(){
+
+    public static void hello() {
         System.out.println("Hello World");
     }
+
+    public static void Hello(String message) {
+        System.out.println(message);
+    }
+
 }
