@@ -23,4 +23,9 @@ public class Main {
     public static void hello(){
         System.out.println("Hello World");
     }
+
+    public static int mul(int a, int b){
+        return a * b;
+        
+    }
 }
