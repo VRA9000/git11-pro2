@@ -34,5 +34,8 @@ public class Main {
     public static int mod(int a, int b){
         return a % b;
     }
+    public static void helloWorld(){
+        System.out.println("Hello World");
+    }
 
 }
