@@ -28,4 +28,7 @@ public class Main {
         return a * b;
         
     }
+    public static void welcome(){
+       System.out.println("Welcome");
+    }
 }
