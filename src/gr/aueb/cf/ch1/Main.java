@@ -27,10 +27,11 @@ public class Main {
     public static int mul(int a, int b){
         return a * b;
     }
-    public static int mod(int a, int b){
-        return a % b;
-    }
+
     public static void welcome(){
        System.out.println("Welcome");
+    }
+    public static int mod(int a, int b){
+        return a % b;
     }
 }
